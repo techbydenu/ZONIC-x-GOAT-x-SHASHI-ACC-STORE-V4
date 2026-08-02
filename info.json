@@ -1,0 +1,11 @@
+{
+    "title": "Sample Configuration",
+    "version": "1.0",
+    "status": "Active",
+    "items_count": 4,
+    "tags": [
+        "sample",
+        "archive",
+        "zip"
+    ]
+}
